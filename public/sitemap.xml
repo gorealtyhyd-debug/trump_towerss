@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://trumptowerskokapet.in/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://trumptowerskokapet.in/og-image.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://trumptowerskokapet.in/images/towers.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://trumptowerskokapet.in/images/masterplan.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://trumptowerskokapet.in/images/am-lounge.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://trumptowerskokapet.in/images/am-pool.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://trumptowerskokapet.in/images/am-podium.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://trumptowerskokapet.in/images/legacy-hyderabad.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://trumptowerskokapet.in/images/legacy-mumbai.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://trumptowerskokapet.in/images/legacy-pune.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://trumptowerskokapet.in/images/legacy-gurgaon.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://trumptowerskokapet.in/images/legacy-kolkata.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://trumptowerskokapet.in/llms.txt</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.3</priority>
+  </url>
+</urlset>
